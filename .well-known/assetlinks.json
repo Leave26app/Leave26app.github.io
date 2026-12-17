@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.leave26.app",
+      "sha256_cert_fingerprints": [
+        "0E:78:F7:F3:5E:1C:C6:59:54:C1:7C:B2:9F:9D:B4:5B:ED:E0:39:1F:C0:8D:31:15:BF:BA:CF:9E:DD:93:88:D8"
+      ]
+    }
+  }
+]
